@@ -1,5 +1,7 @@
 # doco
 
+Web UI and React component for managing documents, knowledge graphs, and chat with a [Morphik](https://morphik.ai) server. Live demo at [doco-steel.vercel.app](https://doco-steel.vercel.app).
+
 ## Props
 
 | Prop            | Type                    | Default                   | Description                            |
